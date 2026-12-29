@@ -51,4 +51,4 @@ Stadium::from(1)->toArray(); // 上の値をまとめた配列
 
 ## 📄 License
 
-BVP Stadium は [MIT license](LICENSE) の元で公開されています。
+BVP Stadium は [MIT license](LICENSE) の下で公開されています。
