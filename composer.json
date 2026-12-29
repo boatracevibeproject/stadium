@@ -1,6 +1,6 @@
 {
     "name": "bvp/stadium",
-    "description": "BVP Stadium",
+    "description": "BVP Stadium：全 24 場の番号・名称などを扱う PHP ライブラリ | PHP library for the 24 boatrace stadiums",
     "license": "MIT",
     "type": "library",
     "keywords": [
@@ -39,6 +39,9 @@
         "allow-plugins": {
             "ergebnis/composer-normalize": true
         }
+    },
+    "scripts": {
+        "test": "phpunit"
     },
     "$schema": "https://getcomposer.org/schema.json"
 }
