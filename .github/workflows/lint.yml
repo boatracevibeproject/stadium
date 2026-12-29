@@ -1,4 +1,4 @@
-name: lint
+name: Lint
 
 on:
   push:
@@ -22,12 +22,12 @@ jobs:
           - '8.3'
     steps:
       - name: Setup PHP ${{ matrix.php-version }}
-        uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962
+        uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a
         with:
           php-version: ${{ matrix.php-version }}
           extensions: mbstring, xml
 
-      - name: Checkout Repository
+      - name: Checkout repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
 
       # このパッケージは PHP 8.1 を支えるが、Pint は 8.2 以上を要求する。
@@ -39,8 +39,8 @@ jobs:
       - name: Run Pint
         run: $(composer global config bin-dir --absolute)/pint --test
 
-      - name: Install Dependencies
+      - name: Install dependencies
         run: composer install --prefer-dist --no-interaction --no-progress --dev
 
-      - name: Check composer.json Normalization
+      - name: Check composer.json normalization
         run: composer normalize --dry-run
